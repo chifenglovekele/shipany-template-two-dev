@@ -1,3 +1,5 @@
+
+
 # PPP Calculator
 
 > **📚 Supabase 迁移完成！** 查看 **[SUPABASE_README.md](./SUPABASE_README.md)** 了解所有文档和快速开始指南。
@@ -65,7 +67,7 @@ Read [PPP Calculator Document](https://pppcalculator.world/docs/quick-start) to 
 
 ## 💬 Feedback
 
-Submit your feedbacks on [Github Issues](https://github.com/pppcalculator/pppcalculator/issues)
+Submit your feedback on [Github Issues](https://github.com/pppcalculator/pppcalculator/issues)
 
 ## 📄 LICENSE
 
